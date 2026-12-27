@@ -71,6 +71,8 @@ Built on [WinBox](https://github.com/nextapps-de/winbox) with CSS overrides for 
 
 ## Development
 
+Use Node.js 26 (`nvm use`) and Yarn Classic 1.22.22. Run `yarn install --frozen-lockfile` and `yarn dev` to start the app. To reproduce the Pages checks, run `SKIP_NETWORK_TESTS=true yarn test` and `yarn build`. Run `yarn test` to include remote PDF fixtures.
+
 ### Conventions
 
 - **TDD** --tests are written before implementation
